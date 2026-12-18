@@ -4,8 +4,9 @@
 
 Ph.D. in Electrical Engineering with **15+ years of R&D and leadership experience** bridging **Physical AI foundation models (`VLA · VLM · VLN`)**, **low-latency XR teleoperation**, **real-time ROS 2 control**, and **nonlinear/fault-tolerant control** across single- and dual-arm manipulators, mobile humanoids, dexterous hands, and quadruped robots.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anh%20Tuan%20Vo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anh-tuan-vo-37721b11b/)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-67%20Papers%20(37%20SCI%2FE)-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=NKDxj6sAAAAJ)
 [![Email](https://img.shields.io/badge/Email-voanhtuan2204%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:voanhtuan2204@gmail.com)
-[![Publications](https://img.shields.io/badge/Publications-67%20(37%20SCI%2FE)-0A66C2?style=flat-square&logo=googlescholar&logoColor=white)](#publications--recognition)
 
 ---
 
@@ -71,7 +72,7 @@ Ph.D. in Electrical Engineering with **15+ years of R&D and leadership experienc
 
 ## Publications & Recognition
 
-- **67 Peer-Reviewed Publications**: **49 Journal Articles** (`37 SCI(E)`, `10 Scopus`, `2 ESCI`) and **18 Conference Papers** (`15 International`, `3 National`).
+- **67 Peer-Reviewed Publications** ([Google Scholar](https://scholar.google.com/citations?user=NKDxj6sAAAAJ)): **49 Journal Articles** (`37 SCI(E)`, `10 Scopus`, `2 ESCI`) and **18 Conference Papers** (`15 International`, `3 National`).
 - **Editorial & Peer Review**: Special Issue Editor (*Mathematics*, MDPI), Technical Committee Member (MMIE), and Peer Reviewer for **IEEE** and **ISA Transactions**.
 - **Selected Awards**: *Editor's Choice Article Award* (*Machines*, 2023) · *Best Paper Award* (ICIC 2019) · *Excellent SCI(E) Paper Award* (BK21PLUS, 2019).
 - **Education**: **Ph.D. in Electrical Engineering**, University of Ulsan, Republic of Korea (2016–2021).
