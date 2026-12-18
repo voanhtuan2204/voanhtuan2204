@@ -23,6 +23,9 @@ Ph.D. in Electrical Engineering with **15+ years of R&D and leadership experienc
 | **MOMA Bimanual Toolbox Opening & Assembly** | **Vision-Guided Pick-and-Place (Live Perception)** |
 | [![MOMA Toolbox](assets/07_physical_ai_moma_toolbox.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/07_physical_ai_moma_toolbox.mp4) | [![Vision Pick and Place](assets/08_physical_ai_vision_pick_place.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/08_physical_ai_vision_pick_place.mp4) |
 | Long-horizon dual-arm toolbox opening and tool manipulation on **MOMA**. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/07_physical_ai_moma_toolbox.mp4) | Closed-loop RGB-D vision + dexterous grasping with live camera/inference view. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/08_physical_ai_vision_pick_place.mp4) |
+| **Multi-Object VLA Fruit Picking** | **MOMA Dual-Arm Tool Placement** |
+| [![VLA Fruit Picking](assets/13_physical_ai_vla_fruit_picking.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/13_physical_ai_vla_fruit_picking.mp4) | [![MOMA Tool Placement](assets/14_physical_ai_moma_tool_placement.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/14_physical_ai_moma_tool_placement.mp4) |
+| Multi-step visuomotor grasping and tray sorting on **YBL** + dexterous hand. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/13_physical_ai_vla_fruit_picking.mp4) | Bimanual tool alignment and precision placement inside toolbox tray on **MOMA**. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/14_physical_ai_moma_tool_placement.mp4) |
 
 ---
 
@@ -35,6 +38,9 @@ Ph.D. in Electrical Engineering with **15+ years of R&D and leadership experienc
 | **Single-Arm + Dexterous Hand XR Teleop** | **Bimanual XR Data Collection (LeRobot Pipeline)** |
 | [![Single Arm XR Teleop](assets/09_teleop_arm_hand_xr.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/09_teleop_arm_hand_xr.mp4) | [![Bimanual Data Collection](assets/10_teleop_bimanual_data_collection.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/10_teleop_bimanual_data_collection.mp4) |
 | Synchronized **Meta Quest 3** 6-DOF pose-to-velocity & hand retargeting on **YBL** arm. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/09_teleop_arm_hand_xr.mp4) | Recording synchronized multi-camera Vision–State–Action demonstrations on **MOMA**. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/10_teleop_bimanual_data_collection.mp4) |
+| **Workstation XR Teleop & Live Telemetry** | **Fine 5-Finger Dexterous Articulation** |
+| [![Workstation Telemetry](assets/15_teleop_workstation_telemetry.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/15_teleop_workstation_telemetry.mp4) | [![Finger Articulation](assets/16_teleop_finger_articulation.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/16_teleop_finger_articulation.mp4) |
+| Distributed **Jetson + Zenoh** teleop workstation with real-time state monitoring. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/15_teleop_workstation_telemetry.mp4) | High-DOF individual finger tracking and low-latency dexterous hand control. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/16_teleop_finger_articulation.mp4) |
 
 ---
 
@@ -47,6 +53,18 @@ Ph.D. in Electrical Engineering with **15+ years of R&D and leadership experienc
 | **Visual Target Tracking & Active Following** | **Autonomous Object Approach & Interaction** |
 | [![Target Tracking](assets/11_quadruped_visual_target_tracking.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/11_quadruped_visual_target_tracking.mp4) | [![Object Interaction](assets/12_quadruped_object_interaction.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/12_quadruped_object_interaction.mp4) |
 | Real-time RGB-D target detection & reactive velocity tracking on quadruped hardware. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/11_quadruped_visual_target_tracking.mp4) | Autonomous navigation, object approach, and physical box interaction in an open hall. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/12_quadruped_object_interaction.mp4) |
+| **Wide-Area Hall Person Following** | **Quadruped Cargo Box Pushing** |
+| [![Hall Autonomy](assets/17_quadruped_hall_autonomy.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/17_quadruped_hall_autonomy.mp4) | [![Box Pushing](assets/18_quadruped_box_pushing.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/18_quadruped_box_pushing.mp4) |
+| Continuous vision-based person following & obstacle avoidance in an open hall. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/17_quadruped_hall_autonomy.mp4) | Dynamic quadruped contact & wheeled cargo box pushing demo. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/18_quadruped_box_pushing.mp4) |
+
+---
+
+### 4. Simulation & Dual-Arm Motion Retargeting
+
+| 14-DOF Bimanual Retargeting (Front View) | Dual-Arm IK & Workspace Validation (Overhead) |
+| :---: | :---: |
+| [![Sim Retargeting Front](assets/19_sim_bimanual_retargeting_front.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/19_sim_bimanual_retargeting_front.mp4) | [![Sim IK Overhead](assets/20_sim_bimanual_ik_overhead.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/20_sim_bimanual_ik_overhead.mp4) |
+| Real-time **Marvin M6S** 14-DOF bimanual XR retargeting validated in simulation. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/19_sim_bimanual_retargeting_front.mp4) | Dual-arm **DLS-IK** workspace verification and collision-free trajectory testing. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/20_sim_bimanual_ik_overhead.mp4) |
 
 ---
 
