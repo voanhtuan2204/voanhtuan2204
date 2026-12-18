@@ -19,6 +19,9 @@ Ph.D. in Electrical Engineering with **15+ years of R&D and leadership experienc
 | :---: | :---: |
 | [![Bimanual Sorting](assets/01_physical_ai_bimanual_sorting.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/01_physical_ai_bimanual_sorting.mp4) | [![VLA Object Picking](assets/02_physical_ai_vla_object_picking.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/02_physical_ai_vla_object_picking.mp4) |
 | Dual-arm **MOMA** humanoid sorting objects with async **30 Hz** VLA deployment. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/01_physical_ai_bimanual_sorting.mp4) | **YBL** manipulator + dexterous hand autonomous picking (`NVIDIA GR00T`, `π0 / π0.5`). <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/02_physical_ai_vla_object_picking.mp4) |
+| **MOMA Bimanual Toolbox Opening & Assembly** | **Vision-Guided Pick-and-Place (Live Perception)** |
+| [![MOMA Toolbox](assets/07_physical_ai_moma_toolbox.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/07_physical_ai_moma_toolbox.mp4) | [![Vision Pick and Place](assets/08_physical_ai_vision_pick_place.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/08_physical_ai_vision_pick_place.mp4) |
+| Long-horizon dual-arm toolbox opening and tool manipulation on **MOMA**. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/07_physical_ai_moma_toolbox.mp4) | Closed-loop RGB-D vision + dexterous grasping with live camera/inference view. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/08_physical_ai_vision_pick_place.mp4) |
 
 ---
 
@@ -28,6 +31,9 @@ Ph.D. in Electrical Engineering with **15+ years of R&D and leadership experienc
 | :---: | :---: |
 | [![Bimanual VR Teleop](assets/03_teleop_bimanual_vr.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/03_teleop_bimanual_vr.mp4) | [![Dexterous Hand Teleop](assets/04_teleop_dexterous_hand.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/04_teleop_dexterous_hand.mp4) |
 | Low-latency **Meta Quest 3 XR** teleop (`Isaac Teleop` + `Zenoh` + `DLS-IK`) on dual-arm platform. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/03_teleop_bimanual_vr.mp4) | Real-time finger-level retargeting to 5-finger dexterous robotic hand (`HX5-D20` / `Agibot`). <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/04_teleop_dexterous_hand.mp4) |
+| **Single-Arm + Dexterous Hand XR Teleop** | **Bimanual XR Data Collection (LeRobot Pipeline)** |
+| [![Single Arm XR Teleop](assets/09_teleop_arm_hand_xr.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/09_teleop_arm_hand_xr.mp4) | [![Bimanual Data Collection](assets/10_teleop_bimanual_data_collection.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/10_teleop_bimanual_data_collection.mp4) |
+| Synchronized **Meta Quest 3** 6-DOF pose-to-velocity & hand retargeting on **YBL** arm. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/09_teleop_arm_hand_xr.mp4) | Recording synchronized multi-camera Vision–State–Action demonstrations on **MOMA**. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/10_teleop_bimanual_data_collection.mp4) |
 
 ---
 
@@ -37,6 +43,9 @@ Ph.D. in Electrical Engineering with **15+ years of R&D and leadership experienc
 | :---: | :---: |
 | [![Quadruped Locomotion](assets/05_quadruped_locomotion.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/05_quadruped_locomotion.mp4) | [![Quadruped Person Following](assets/06_quadruped_person_following.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/06_quadruped_person_following.mp4) |
 | **500 Hz** `ros2_control` + **50 Hz** LibTorch `QMOE` RL policy on Jetson Orin (`PREEMPT_RT`). <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/05_quadruped_locomotion.mp4) | Non-RT AI autonomy layer: SLAM, `Nav2`, person tracking/following, gestures & voice-to-goal **VLN**. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/06_quadruped_person_following.mp4) |
+| **Visual Target Tracking & Active Following** | **Autonomous Object Approach & Interaction** |
+| [![Target Tracking](assets/11_quadruped_visual_target_tracking.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/11_quadruped_visual_target_tracking.mp4) | [![Object Interaction](assets/12_quadruped_object_interaction.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/12_quadruped_object_interaction.mp4) |
+| Real-time RGB-D target detection & reactive velocity tracking on quadruped hardware. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/11_quadruped_visual_target_tracking.mp4) | Autonomous navigation, object approach, and physical box interaction in an open hall. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/12_quadruped_object_interaction.mp4) |
 
 ---
 
