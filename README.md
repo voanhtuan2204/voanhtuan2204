@@ -1,56 +1,68 @@
-# Hi, I'm Vo Anh Tuan
+# Vo, Anh Tuan, Ph.D.
 
-**Robotics & Physical AI Engineer** — Physical AI (`VLA · VLM · VLN`) · Teleoperation · Quadruped Robotics
+**Project Manager (SW/AI) · Senior R&D Engineer — Robotics, Physical AI & Control Systems**
 
-I build real-world robotic systems spanning **embodied AI policies (VLA / VLM / VLN)**, **low-latency VR & hand-tracking teleoperation**, **bimanual dexterous manipulation**, and **quadruped locomotion & navigation**.
+Ph.D. in Electrical Engineering with **15+ years of R&D and leadership experience** bridging **Physical AI foundation models (`VLA · VLM · VLN`)**, **low-latency XR teleoperation**, **real-time ROS 2 control**, and **nonlinear/fault-tolerant control** across single- and dual-arm manipulators, mobile humanoids, dexterous hands, and quadruped robots.
 
 [![Email](https://img.shields.io/badge/Email-voanhtuan2204%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:voanhtuan2204@gmail.com)
+[![Publications](https://img.shields.io/badge/Publications-67%20(37%20SCI%2FE)-0A66C2?style=flat-square&logo=googlescholar&logoColor=white)](#publications--recognition)
 
 ---
 
 ## Real-World Robot Demos
 
-> Click any preview below to watch the full **720p HD video**.
+> Click any animated preview below to watch the full **720p HD video**.
 
 ### 1. Physical AI (`VLA · VLM · VLN`)
 
-| Bimanual Manipulation & Sorting | VLA Vision-Language Object Picking |
+| Bimanual Humanoid Manipulation & Sorting | VLA Vision-Language Object Picking |
 | :---: | :---: |
 | [![Bimanual Sorting](assets/01_physical_ai_bimanual_sorting.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/01_physical_ai_bimanual_sorting.mp4) | [![VLA Object Picking](assets/02_physical_ai_vla_object_picking.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/02_physical_ai_vla_object_picking.mp4) |
-| Dual-arm humanoid sorting multi-object items into baskets. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/01_physical_ai_bimanual_sorting.mp4) | Dexterous hand picking known objects with visuomotor policy. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/02_physical_ai_vla_object_picking.mp4) |
+| Dual-arm **MOMA** humanoid sorting objects with async **30 Hz** VLA deployment. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/01_physical_ai_bimanual_sorting.mp4) | **YBL** manipulator + dexterous hand autonomous picking (`NVIDIA GR00T`, `π0 / π0.5`). <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/02_physical_ai_vla_object_picking.mp4) |
 
 ---
 
-### 2. Teleoperation (VR & Dexterous Hand Tracking)
+### 2. XR Teleoperation & Dexterous Manipulation
 
 | Bimanual Humanoid VR Teleoperation | Dexterous Hand Tracking Teleop |
 | :---: | :---: |
 | [![Bimanual VR Teleop](assets/03_teleop_bimanual_vr.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/03_teleop_bimanual_vr.mp4) | [![Dexterous Hand Teleop](assets/04_teleop_dexterous_hand.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/04_teleop_dexterous_hand.mp4) |
-| Real-time dual-arm robot teleoperation via VR headset & motion retargeting. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/03_teleop_bimanual_vr.mp4) | Finger-level hand-tracking retargeting to a 5-finger dexterous robotic hand. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/04_teleop_dexterous_hand.mp4) |
+| Low-latency **Meta Quest 3 XR** teleop (`Isaac Teleop` + `Zenoh` + `DLS-IK`) on dual-arm platform. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/03_teleop_bimanual_vr.mp4) | Real-time finger-level retargeting to 5-finger dexterous robotic hand (`HX5-D20` / `Agibot`). <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/04_teleop_dexterous_hand.mp4) |
 
 ---
 
-### 3. Quadruped Robotics
+### 3. Quadruped Robotics & Autonomy
 
-| Quadruped Locomotion | Visual Person Following & Navigation |
+| Real-Time Quadruped Locomotion | Visual Person Following & VLN |
 | :---: | :---: |
 | [![Quadruped Locomotion](assets/05_quadruped_locomotion.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/05_quadruped_locomotion.mp4) | [![Quadruped Person Following](assets/06_quadruped_person_following.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/06_quadruped_person_following.mp4) |
-| Real-world quadruped deployment and locomotion testing in the lab. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/05_quadruped_locomotion.mp4) | Autonomous quadruped tracking and following a person in an open hall. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/06_quadruped_person_following.mp4) |
+| **500 Hz** `ros2_control` + **50 Hz** LibTorch `QMOE` RL policy on Jetson Orin (`PREEMPT_RT`). <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/05_quadruped_locomotion.mp4) | Non-RT AI autonomy layer: SLAM, `Nav2`, person tracking/following, gestures & voice-to-goal **VLN**. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/06_quadruped_person_following.mp4) |
 
 ---
 
-## Focus Areas
+## Core Expertise & Technical Impact
 
-- **Physical AI (`VLA · VLM · VLN`)**: End-to-end visuomotor manipulation, multimodal perception, semantic grounding, and instruction-following navigation.
-- **Teleoperation**: Low-latency VR & vision-based hand retargeting for bimanual arms, dexterous hands, and demonstration dataset collection.
-- **Quadruped Robotics**: RL-based locomotion, sim-to-real transfer, visual tracking, and real-world deployment.
-- **Robotics Systems**: Real-time ROS 2 / C++ / Python pipelines, simulation environments, and hardware integration.
+- **VLA Foundation Models & Async Real-Time Deployment**: Benchmarked **12+ VLA & visuomotor policies** (`NVIDIA GR00T`, `π0 / π0.5`, `SmolVLA`, `Diffusion VLA`, `ACT`, `Multitask DiT`, `X-VLA`) and deployed real-robot policies with **FlowDAgger steering**, dual-thread async GPU prefetch, and **30 Hz non-blocking control** (cross-fade chunk blending & EMA safety filtering).
+- **Distributed XR Teleoperation & LeRobot Data Pipelines**: Architected multi-node **Jetson (Thor / AGX / Nano / Orin) + Zenoh** pub/sub pipelines uniting Record & Inference modes with **Meta Quest 3 XR** (`Isaac Teleop`, `CloudXR/WebXR`), `MoveIt 2`, and dexterous hands (`ROBOTIS HX5-D20`, `Agibot`).
+- **Two-Layer Real-Time Quadruped SW Architecture**: Unified **ROS 2** architecture on **Jetson Orin (`Ubuntu 24.04 PREEMPT_RT`)** separating **500 Hz `ros2_control`** (C++ state machine, IK, 50 Hz LibTorch QMOE RL, `mujoco_ros2_control` sim-to-real parity) from non-RT AI autonomy (3D/2D SLAM, `Nav2`, person following, gesture recognition, and VLN).
+- **Robotic Vision & Advanced Control**: RGB-D & 3D LiDAR perception (`RealSense`, `Livox Mid-360S`, SVD hand-eye calibration), nonlinear & fault-tolerant control (`TSMC`, `CTC`, `PINN-SR`), and Deep RL (`PPO`, `SAC+HER`).
 
 ---
 
 ## Technical Stack
 
-- **Physical AI & Learning**: VLA · VLM · VLN · Imitation Learning · Reinforcement Learning · PyTorch
-- **Simulation**: NVIDIA Isaac Sim / Isaac Lab · MuJoCo · Gazebo
-- **Robotics & Middleware**: ROS 2 · C++ · Python · URDF / MJCF · DDS / ZMQ / WebRTC
-- **Hardware Platforms**: Quadruped Robots · Dual-Arm Humanoids · Dexterous Robotic Hands · VR Teleop Systems
+| Layer | Technologies |
+| :--- | :--- |
+| **Physical AI & Control** | `NVIDIA GR00T` · `π0 / π0.5` · `SmolVLA` · `Diffusion VLA` · `ACT` · `LeRobot` · `FlowDAgger` · `VLN` · `LibTorch RL` · `TSMC / CTC / PINN-SR` |
+| **Middleware & Teleop** | `ROS 2` (`ros2_control`, `MoveIt 2`, `Nav2`, `SLAM`) · `Zenoh` · `Isaac Teleop` · `Meta Quest 3 XR` · `CloudXR / WebXR` |
+| **Simulation & Languages** | `Isaac Sim` · `Isaac Lab` · `MuJoCo` · `Gazebo` · `Python` · `C++` · `MATLAB/Simulink` |
+| **Compute & Hardware** | `Jetson Thor / AGX / Orin / Nano (PREEMPT_RT)` · `MOMA Humanoid` · `YBL Cobots` · `Marvin M6S` · `SO-101` · `ROBOTIS HX5-D20` · `RobStride QDD` · `Livox Mid-360S` · `RealSense` |
+
+---
+
+## Publications & Recognition
+
+- **67 Peer-Reviewed Publications**: **49 Journal Articles** (`37 SCI(E)`, `10 Scopus`, `2 ESCI`) and **18 Conference Papers** (`15 International`, `3 National`).
+- **Editorial & Peer Review**: Special Issue Editor (*Mathematics*, MDPI), Technical Committee Member (MMIE), and Peer Reviewer for **IEEE** and **ISA Transactions**.
+- **Selected Awards**: *Editor's Choice Article Award* (*Machines*, 2023) · *Best Paper Award* (ICIC 2019) · *Excellent SCI(E) Paper Award* (BK21PLUS, 2019).
+- **Education**: **Ph.D. in Electrical Engineering**, University of Ulsan, Republic of Korea (2016–2021).
