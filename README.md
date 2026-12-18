@@ -59,10 +59,19 @@ Ph.D. in Electrical Engineering with **15+ years of R&D and leadership experienc
 
 ---
 
-### 4. Simulation & Dual-Arm Motion Retargeting
+### 4. Simulation, Deep RL & Control (`MuJoCo · ROS 2`)
 
-| 14-DOF Bimanual Retargeting (Front View) | Dual-Arm IK & Workspace Validation (Overhead) |
+| Deep RL (`PPO`) Pick-and-Place — Samsung FARA AT2 | Samsung FARA AT2 — 3D Trajectory Pick-and-Place |
 | :---: | :---: |
+| [![DRL PPO FARA](assets/21_sim_drl_ppo_fara_pick_place.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/21_sim_drl_ppo_fara_pick_place.mp4) | [![FARA 3D Trajectory](assets/22_sim_fara_3d_trajectory.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/22_sim_fara_3d_trajectory.mp4) |
+| **PPO** deep reinforcement learning policy trained in **MuJoCo** for industrial pick-and-place. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/21_sim_drl_ppo_fara_pick_place.mp4) | Smooth 3D trajectory planning & execution on **Samsung FARA AT2** in **MuJoCo**. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/22_sim_fara_3d_trajectory.mp4) |
+| **6-DOF Manipulator — Trajectory-Guided Pick-and-Place** | **6-DOF Manipulator — Multi-Bin Color Sorting** |
+| [![6DOF Trajectory Pick](assets/23_sim_6dof_trajectory_pick_place.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/23_sim_6dof_trajectory_pick_place.mp4) | [![6DOF Multi-Bin Sorting](assets/24_sim_6dof_multi_bin_sorting.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/24_sim_6dof_multi_bin_sorting.mp4) |
+| Collision-free 3D arc trajectory planning (`MoveIt 2` + `MuJoCo`) with gripper pick-and-place. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/23_sim_6dof_trajectory_pick_place.mp4) | Automated multi-object sorting into color-coded bins in **MuJoCo** simulation. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/24_sim_6dof_multi_bin_sorting.mp4) |
+| **3-RRR Planar Parallel Robot — Figure-8 Tracking** | **6-DOF Manipulator — Real-Time Trajectory Control** |
+| [![Parallel Robot Figure-8](assets/25_sim_parallel_robot_figure8.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/25_sim_parallel_robot_figure8.mp4) | [![6DOF Tracking Control](assets/26_sim_6dof_trajectory_tracking.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/26_sim_6dof_trajectory_tracking.mp4) |
+| Closed-loop nonlinear control & lemniscate trajectory tracking on a **3-RRR** parallel robot. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/25_sim_parallel_robot_figure8.mp4) | High-precision 3D end-effector trajectory tracking (`TSMC` / `CTC`) in **MuJoCo**. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/26_sim_6dof_trajectory_tracking.mp4) |
+| **14-DOF Bimanual Retargeting (Front View)** | **Dual-Arm IK & Workspace Validation (Overhead)** |
 | [![Sim Retargeting Front](assets/19_sim_bimanual_retargeting_front.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/19_sim_bimanual_retargeting_front.mp4) | [![Sim IK Overhead](assets/20_sim_bimanual_ik_overhead.gif)](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/20_sim_bimanual_ik_overhead.mp4) |
 | Real-time **Marvin M6S** 14-DOF bimanual XR retargeting validated in simulation. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/19_sim_bimanual_retargeting_front.mp4) | Dual-arm **DLS-IK** workspace verification and collision-free trajectory testing. <br/> [Watch Full HD Video](https://github.com/voanhtuan2204/voanhtuan2204/releases/download/v1.0-demos/20_sim_bimanual_ik_overhead.mp4) |
 
